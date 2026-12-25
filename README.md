@@ -1,5 +1,7 @@
 # Hyperplane transversals of families with bounded packing number
 
+Zenodo: [doi:10.5281/zenodo.24536255](https://doi.org/10.5281/zenodo.24536255) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
 
 Source and PDF of the paper of the same title.
