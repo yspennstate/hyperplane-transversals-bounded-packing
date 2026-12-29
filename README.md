@@ -17,6 +17,6 @@ excess over nu/d, taken over all nu, is (1+o(1)) log2 d.
 
 ## Layout
 
-- `paper/main.tex`, `paper/main.pdf` - the paper (built with tectonic).
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24536256)) - the paper (built with tectonic).
 - `CREDITS.md` - which earlier result is used where.
 - `SHA256SUMS` - checksums of the files above.
